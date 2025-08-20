@@ -1,6 +1,6 @@
 # Presentación
-Hola! Mi nombre es [COMPLETAR].
+Hola! Mi nombre es Augusto Fermin Canepa Cervini.
 
-En mi tiempo libre me gusta...
+En mi tiempo libre me gusta usar Linux y evitar Windows.
 
-Mi instrucción favorita del manual de intel es...
+Mi instrucción favorita del manual de intel es RDRAND.
